@@ -1,0 +1,23 @@
+{
+  "name": "copilot-sdk",
+  "version": "0.1.0",
+  "description": "Use the Microsoft Copilot SDK to embed Copilot agentic workflows in Node.js, Python, Go, .NET, Java, and Rust applications.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://github.com/microsoft/copilot-sdk"
+  },
+  "homepage": "https://github.com/microsoft/copilot-sdk",
+  "repository": "https://github.com/microsoft/copilot-sdk",
+  "license": "MIT",
+  "keywords": [
+    "copilot",
+    "sdk",
+    "agents",
+    "typescript",
+    "python",
+    "go",
+    "dotnet",
+    "java",
+    "rust"
+  ]
+}

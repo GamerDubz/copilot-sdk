@@ -1,0 +1,46 @@
+{
+  "name": "copilot-sdk",
+  "version": "0.1.0",
+  "description": "Use the Microsoft Copilot SDK to embed Copilot agentic workflows in Node.js, Python, Go, .NET, Java, and Rust applications.",
+  "author": {
+    "name": "Microsoft",
+    "url": "https://github.com/microsoft/copilot-sdk"
+  },
+  "homepage": "https://github.com/microsoft/copilot-sdk",
+  "repository": "https://github.com/microsoft/copilot-sdk",
+  "license": "MIT",
+  "keywords": [
+    "copilot",
+    "sdk",
+    "agents",
+    "typescript",
+    "python",
+    "go",
+    "dotnet",
+    "java",
+    "rust",
+    "byok",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Microsoft Copilot SDK",
+    "shortDescription": "Embed Copilot agent workflows with the multi-language SDK",
+    "longDescription": "Skills for building with the Microsoft Copilot SDK: install and start a client in Node.js/TypeScript, Python, Go, .NET, Java, or Rust; authenticate with GitHub tokens or BYOK; create sessions; stream events; and register custom tools. Points agents at the repo docs for MCP, hooks, custom agents, and runtime hosting.",
+    "developerName": "Microsoft",
+    "category": "Coding",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/microsoft/copilot-sdk",
+    "supportURL": "https://github.com/microsoft/copilot-sdk/blob/main/SUPPORT.md",
+    "brandColor": "#24292F",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png",
+    "defaultPrompt": [
+      "Help me embed Copilot in my app with the Microsoft Copilot SDK.",
+      "Show a first-session example for my language.",
+      "Configure authentication or BYOK for the Copilot SDK."
+    ]
+  }
+}

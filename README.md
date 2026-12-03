@@ -168,6 +168,20 @@ Please use the [GitHub Issues](https://github.com/github/copilot-sdk/issues) pag
 - **[Cookbook](https://github.com/github/awesome-copilot/blob/main/cookbook/copilot-sdk)** – Practical recipes for common tasks across all languages
 - **[More Resources](https://github.com/github/awesome-copilot/blob/main/plugins/copilot-sdk/README.md)** – SDK instructions for C#, Go, Node.js/TypeScript, and Python, plus a skill
 
+## Agent skills marketplace
+
+This repository ships an agent-agnostic skills plugin under `plugins/copilot-sdk/`
+(catalog entry `copilot-sdk`). Coding agents can install it from the marketplace
+manifests in `.agents/plugins/` and `.claude-plugin/`:
+
+```sh
+claude plugin marketplace add microsoft/copilot-sdk
+claude plugin install copilot-sdk@copilot-sdk
+```
+
+For Codex, add `microsoft/copilot-sdk` as a marketplace and enable
+`copilot-sdk@copilot-sdk`. See `plugins/copilot-sdk/README.md`.
+
 ## Unofficial, Community-maintained SDKs
 
 ⚠️ Disclaimer: These are unofficial, community-driven SDKs and they are not supported by GitHub. Use at your own risk.

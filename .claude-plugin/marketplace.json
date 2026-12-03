@@ -1,0 +1,28 @@
+{
+  "name": "copilot-sdk",
+  "description": "Agent skills for embedding Copilot agentic workflows with the Microsoft Copilot SDK across Node.js, Python, Go, .NET, Java, and Rust.",
+  "owner": {
+    "name": "Microsoft",
+    "url": "https://github.com/microsoft/copilot-sdk"
+  },
+  "plugins": [
+    {
+      "name": "copilot-sdk",
+      "displayName": "Microsoft Copilot SDK",
+      "source": "./plugins/copilot-sdk",
+      "description": "Use the Microsoft Copilot SDK to start clients, authenticate, stream sessions, and register custom tools in Node.js, Python, Go, .NET, Java, and Rust.",
+      "category": "development",
+      "keywords": [
+        "copilot",
+        "sdk",
+        "agents",
+        "typescript",
+        "python",
+        "go",
+        "dotnet",
+        "java",
+        "rust"
+      ]
+    }
+  ]
+}
